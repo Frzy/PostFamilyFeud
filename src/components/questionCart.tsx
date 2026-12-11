@@ -66,6 +66,10 @@ export default function QuestionCart({
           setRoundMode(ROUND_MODE.NORMAL)
         }
 
+        q.answers.forEach((a) => {
+          a.showAnswer = false
+        })
+
         channel.publish(ABLY_EVENTS.PUBLISH_QUESITON, q)
       }
     }
