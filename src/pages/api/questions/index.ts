@@ -87,7 +87,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
 
   switch (answerCount) {
     case '3':
-      data = await getQuestions  (3, pageNumber)
+      data = await getQuestions(3, pageNumber)
       break;
     case '4':
       data =await getQuestions(4, pageNumber)

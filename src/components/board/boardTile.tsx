@@ -22,10 +22,12 @@ export default function BoardTile({
   const [hasFlipped, setHasFlipped] = React.useState(false)
 
   React.useEffect(() => {
+    if (isBlank) setHasFlipped(false)
+
     if (showAnswer === undefined || hasFlipped === showAnswer) return
 
     setHasFlipped(showAnswer)
-  }, [showAnswer, hasFlipped])
+  }, [showAnswer, hasFlipped, isBlank])
 
   if (isBlank) return <BlankBoardTile />
 
